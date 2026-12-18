@@ -51,8 +51,8 @@ This project focuses on analysing Amazon product data using SQL Server and Power
 ## Project Files
 - `amazon_product_analysis.sql` – SQL queries used for exploratory analysis.
 - `Amazon_Product_Analysis.pbix` – Interactive Power BI dashboard.
-- `dashboard.png` – Main dashboard screenshot.
-- `filters.png` – Filter popup screenshot.
+- `dashboard.jpg` – Main dashboard screenshot.
+- `filters.jpg` – Filter popup screenshot.
 
 ## Future Improvements
 - Explore additional product-level insights.
